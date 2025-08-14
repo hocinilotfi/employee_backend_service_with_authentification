@@ -1,0 +1,1 @@
+robot tests/api/crud_test.robot
